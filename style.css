@@ -1,0 +1,43 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* body{
+overflow-x: hidden;} */
+.header{
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;z-index: 1 !important;
+}
+.hero{
+    margin-top: 100px !important;
+    background-color: rgb(144, 22, 244) !important;
+}
+
+
+.card{
+    border: none !important;
+}
+
+a{
+    color: purple !important;
+}
+
+span{
+    padding-left: 5px !important;
+    color: gray !important;
+    font-size: 10px !important;
+}
+
+
+
+
+
+
+@media(max-width:700px){
+.image{
+        width: 300px !important;
+    }
+}
