@@ -3,8 +3,8 @@
     margin: 0;
     box-sizing: border-box;
 }
-/* body{
-overflow-x: hidden;} */
+body{
+overflow-x: hidden;}
 .header{
     position: fixed !important;
     top: 0 !important;
@@ -18,15 +18,17 @@ overflow-x: hidden;} */
 .btn1{
     width: 200px !important;
 }
+.btn2{
+    background-color: #7C4EE4;
+}
 
 .card{
     border: none !important;
 }
 
 a{
-    color: purple !important;
+    color: #7C4EE4!important;
 }
-
 span{
     padding-left: 5px !important;
     color: gray !important;
@@ -57,6 +59,31 @@ margin-top: 20px;
     color: gray;
     width: 550px;
     padding-top: 20px;
+}
+
+.hero1{
+    max-width: 1400px;
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-bottom: 200px;
+}
+.hero1 .image{
+    width: 700px;
+    height: 300px;
+    margin-top: 60px;
+    position: absolute;
+}
+.hero1 .content{
+        width: 700px;
+    min-height: 300px;
+    background-color:rgb(232, 232, 227);
+    padding: 30px;
+    margin-top: -30px;
+    position: relative;
+    top: 250px;
 }
 
 @media(max-width:700px){
