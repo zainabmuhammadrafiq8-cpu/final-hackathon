@@ -86,8 +86,56 @@ margin-top: 20px;
     top: 250px;
 }
 
+
 @media(max-width:700px){
-.image{
-        width: 300px !important;
+    .footer h1 {
+        width: 400px;
+        padding: 10px;
     }
+        .footer p {
+        width: 300px;
+        padding: 10px;
+    }
+.footer input{
+    width: 200px;
 }
+}
+ 
+ @media(max-width:410px){
+    img{
+        width: 350px;
+    }
+    nav img{
+        width: 150px;
+    }
+    .image img{
+        width: 350px;
+    }
+    .nav-item img{
+        width: 50px;
+    }
+ }
+  @media(max-width:450px){
+    .btn1{
+        width: 100px !important;
+        height: 50px;
+    }
+  }
+
+  @media(max-width:360px){
+    .hero .image{
+        width: 250px !important;
+        padding: 5px !important;
+    }
+    .hero{
+        margin: 0 auto !important;
+    }
+    .hero1{
+        width: 280px;
+    }
+    .image img{
+        width: 280px;
+        height: 250px;
+    }
+  }
+
